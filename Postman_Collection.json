@@ -1,0 +1,46 @@
+{
+	"info": {
+		"name": "Developer Landing API",
+		"description": "API for developer landing page with AI integration",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"variable": [
+		{
+			"key": "baseUrl",
+			"value": "http://localhost:8080/api"
+		}
+	],
+	"item": [
+		{
+			"name": "Health Check",
+			"request": {
+				"method": "GET",
+				"url": "{{baseUrl}}/health"
+			}
+		},
+		{
+			"name": "Submit Contact Form",
+			"request": {
+				"method": "POST",
+				"url": "{{baseUrl}}/contact",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"name\": \"John Doe\",\n  \"phone\": \"+1 234 567 8900\",\n  \"email\": \"john@example.com\",\n  \"comment\": \"Hello! I am interested in your services. Looking forward to potential collaboration on a new project.\"\n}"
+				}
+			}
+		},
+		{
+			"name": "Get Metrics",
+			"request": {
+				"method": "GET",
+				"url": "{{baseUrl}}/metrics"
+			}
+		}
+	]
+}

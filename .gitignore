@@ -1,0 +1,25 @@
+# Dependencies
+/vendor/
+composer.phar
+
+# Environment
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+storage/logs/*.log
+storage/logs/contacts.json
+storage/rate_limit/*.json
+
+# Cache
+storage/cache/

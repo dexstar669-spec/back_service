@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Developer Landing | Backend & AI Solutions</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <div class="nav__container">
+            <a href="#" class="nav__logo">
+                <span class="nav__logo-bracket">&lt;</span>Dev<span class="nav__logo-accent">.</span><span class="nav__logo-bracket">/&gt;</span>
+            </a>
+            <ul class="nav__links">
+                <li><a href="#about" class="nav__link">About</a></li>
+                <li><a href="#skills" class="nav__link">Skills</a></li>
+                <li><a href="#projects" class="nav__link">Projects</a></li>
+                <li><a href="#contact" class="nav__link">Contact</a></li>
+            </ul>
+            <button class="nav__toggle" id="navToggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero__bg">
+            <div class="hero__grid"></div>
+            <div class="hero__glow"></div>
+        </div>
+        <div class="hero__container">
+            <div class="hero__content">
+                <div class="hero__terminal">
+                    <div class="terminal__header">
+                        <span class="terminal__dot terminal__dot--red"></span>
+                        <span class="terminal__dot terminal__dot--yellow"></span>
+                        <span class="terminal__dot terminal__dot--green"></span>
+                        <span class="terminal__title">developer@portfolio:~$</span>
+                    </div>
+                    <div class="terminal__body">
+                        <div class="terminal__line">
+                            <span class="terminal__prompt">$</span>
+                            <span class="terminal__text" id="typedText"></span>
+                            <span class="terminal__cursor">|</span>
+                        </div>
+                    </div>
+                </div>
+                <h1 class="hero__title">
+                    Backend Developer<br>
+                    <span class="hero__title-accent">& AI Integration</span>
+                </h1>
+                <p class="hero__subtitle">
+                    Создаю надёжные API, интегрирую AI-решения и строю масштабируемые системы.
+                    PHP, Python, OpenAI API — мой основной стек.
+                </p>
+                <div class="hero__cta">
+                    <a href="#contact" class="btn btn--primary">Связаться</a>
+                    <a href="#projects" class="btn btn--secondary">Смотреть проекты</a>
+                </div>
+                <div class="hero__stats">
+                    <div class="stat">
+                        <span class="stat__number" data-count="5">0</span><span class="stat__plus">+</span>
+                        <span class="stat__label">Лет опыта</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat__number" data-count="50">0</span><span class="stat__plus">+</span>
+                        <span class="stat__label">Проектов</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat__number" data-count="30">0</span><span class="stat__plus">+</span>
+                        <span class="stat__label">Клиентов</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-header__number">01</span>
+                <h2 class="section-header__title">Обо мне</h2>
+                <div class="section-header__line"></div>
+            </div>
+            <div class="about__grid">
+                <div class="about__text">
+                    <p class="about__lead">
+                        Backend-разработчик с фокусом на создание высокопроизводительных API 
+                        и интеграцию AI-технологий в бизнес-процессы.
+                    </p>
+                    <p>
+                        Специализируюсь на PHP (Laravel, Slim), Python (FastAPI, Django) и построении 
+                        микросервисных архитектур. Имею опыт работы с OpenAI API, Claude API и другими 
+                        AI-провайдерами для решения реальных бизнес-задач.
+                    </p>
+                    <p>
+                        Каждый проект — это баланс между чистым кодом, производительностью и 
+                        пользовательским опытом. Верю, что хороший бэкенд должен быть невидимым для 
+                        пользователя, но надёжным как скала.
+                    </p>
+                </div>
+                <div class="about__image">
+                    <div class="about__code-block">
+                        <pre><code><span class="code-comment">// My philosophy</span>
+<span class="code-keyword">class</span> <span class="code-class">Developer</span> {
+    <span class="code-keyword">private</span> $skills = [
+        <span class="code-string">'PHP'</span>, <span class="code-string">'Python'</span>,
+        <span class="code-string">'AI/ML'</span>, <span class="code-string">'APIs'</span>
+    ];
+    
+    <span class="code-keyword">public function</span> <span class="code-function">build</span>($idea) {
+        <span class="code-keyword">return</span> <span class="code-keyword">new</span> <span class="code-class">Solution</span>($idea);
+    }
+}</code></pre>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills" id="skills">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-header__number">02</span>
+                <h2 class="section-header__title">Навыки</h2>
+                <div class="section-header__line"></div>
+            </div>
+            <div class="skills__grid">
+                <div class="skill-card">
+                    <div class="skill-card__icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                        </svg>
+                    </div>
+                    <h3 class="skill-card__title">Backend Development</h3>
+                    <ul class="skill-card__list">
+                        <li>PHP 8.1+ / Laravel / Slim</li>
+                        <li>Python / FastAPI / Django</li>
+                        <li>REST API / GraphQL</li>
+                        <li>Микросервисы</li>
+                    </ul>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-card__icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2a10 10 0 1 0 10 10H12V2z"/>
+                            <path d="M20 12a8 8 0 0 0-8-8v8h8z" fill="currentColor" opacity="0.3"/>
+                        </svg>
+                    </div>
+                    <h3 class="skill-card__title">AI Integration</h3>
+                    <ul class="skill-card__list">
+                        <li>OpenAI API / GPT-4</li>
+                        <li>Anthropic Claude</li>
+                        <li>AI Agent Development</li>
+                        <li>Prompt Engineering</li>
+                    </ul>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-card__icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+                            <line x1="8" y1="21" x2="16" y2="21"/>
+                            <line x1="12" y1="17" x2="12" y2="21"/>
+                        </svg>
+                    </div>
+                    <h3 class="skill-card__title">DevOps & Tools</h3>
+                    <ul class="skill-card__list">
+                        <li>Docker / Kubernetes</li>
+                        <li>PostgreSQL / Redis</li>
+                        <li>Git / CI/CD</li>
+                        <li>Linux Administration</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-header__number">03</span>
+                <h2 class="section-header__title">Проекты</h2>
+                <div class="section-header__line"></div>
+            </div>
+            <div class="projects__grid">
+                <article class="project-card project-card--featured">
+                    <div class="project-card__content">
+                        <span class="project-card__tag">Featured</span>
+                        <h3 class="project-card__title">AI-Powered CRM System</h3>
+                        <p class="project-card__description">
+                            CRM-система с интеграцией AI для автоматической классификации обращений, 
+                            генерации ответов и анализа тональности сообщений.
+                        </p>
+                        <div class="project-card__tech">
+                            <span>PHP</span>
+                            <span>Laravel</span>
+                            <span>OpenAI</span>
+                            <span>PostgreSQL</span>
+                        </div>
+                    </div>
+                    <div class="project-card__image">
+                        <div class="project-card__mockup">
+                            <div class="mockup__bar">
+                                <span></span><span></span><span></span>
+                            </div>
+                            <div class="mockup__content">
+                                <div class="mockup__sidebar"></div>
+                                <div class="mockup__main">
+                                    <div class="mockup__line mockup__line--short"></div>
+                                    <div class="mockup__line mockup__line--medium"></div>
+                                    <div class="mockup__line mockup__line--long"></div>
+                                    <div class="mockup__line mockup__line--short"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+                <article class="project-card">
+                    <div class="project-card__content">
+                        <h3 class="project-card__title">REST API Microservice</h3>
+                        <p class="project-card__description">
+                            Высокопроизводительный API-сервис с rate limiting, кэширований и 
+                            полной документацией OpenAPI.
+                        </p>
+                        <div class="project-card__tech">
+                            <span>Python</span>
+                            <span>FastAPI</span>
+                            <span>Redis</span>
+                        </div>
+                    </div>
+                </article>
+                <article class="project-card">
+                    <div class="project-card__content">
+                        <h3 class="project-card__title">E-commerce Backend</h3>
+                        <p class="project-card__description">
+                            Масштабируемый бэкенд для интернет-магазина с интеграцией 
+                            платёжных систем и управлением заказами.
+                        </p>
+                        <div class="project-card__tech">
+                            <span>PHP</span>
+                            <span>Slim</span>
+                            <span>MySQL</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-header__number">04</span>
+                <h2 class="section-header__title">Контакт</h2>
+                <div class="section-header__line"></div>
+            </div>
+            <div class="contact__grid">
+                <div class="contact__info">
+                    <h3 class="contact__info-title">Давайте работать вместе</h3>
+                    <p class="contact__info-text">
+                        Есть проект или идея? Напишите мне, и обсудим как я могу помочь 
+                        с разработкой вашего бэкенда или интеграцией AI.
+                    </p>
+                    <div class="contact__details">
+                        <div class="contact__detail">
+                            <span class="contact__detail-label">Email</span>
+                            <span class="contact__detail-value">hello@developer.dev</span>
+                        </div>
+                        <div class="contact__detail">
+                            <span class="contact__detail-label">Location</span>
+                            <span class="contact__detail-value">Remote / Worldwide</span>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="contact-form__group">
+                        <label for="name" class="contact-form__label">Имя *</label>
+                        <input type="text" id="name" name="name" class="contact-form__input" required>
+                        <span class="contact-form__error" id="nameError"></span>
+                    </div>
+                    <div class="contact-form__row">
+                        <div class="contact-form__group">
+                            <label for="phone" class="contact-form__label">Телефон *</label>
+                            <input type="tel" id="phone" name="phone" class="contact-form__input" required>
+                            <span class="contact-form__error" id="phoneError"></span>
+                        </div>
+                        <div class="contact-form__group">
+                            <label for="email" class="contact-form__label">Email *</label>
+                            <input type="email" id="email" name="email" class="contact-form__input" required>
+                            <span class="contact-form__error" id="emailError"></span>
+                        </div>
+                    </div>
+                    <div class="contact-form__group">
+                        <label for="comment" class="contact-form__label">Сообщение</label>
+                        <textarea id="comment" name="comment" class="contact-form__textarea" rows="4"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn--primary btn--full" id="submitBtn">
+                        <span class="btn__text">Отправить сообщение</span>
+                        <span class="btn__loader" hidden>
+                            <svg class="spinner" viewBox="0 0 24 24">
+                                <circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="3" stroke-dasharray="30 70"/>
+                            </svg>
+                        </span>
+                    </button>
+                    <div class="contact-form__status" id="formStatus" hidden></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__logo">
+                    <span class="nav__logo-bracket">&lt;</span>Dev<span class="nav__logo-accent">.</span><span class="nav__logo-bracket">/&gt;</span>
+                </div>
+                <p class="footer__text">Backend Developer & AI Integration Specialist</p>
+                <div class="footer__social">
+                    <a href="#" class="footer__social-link" aria-label="GitHub">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+                        </svg>
+                    </a>
+                    <a href="#" class="footer__social-link" aria-label="LinkedIn">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                        </svg>
+                    </a>
+                </div>
+                <p class="footer__copy">&copy; 2026 Developer. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
